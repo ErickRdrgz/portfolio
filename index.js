@@ -34,7 +34,7 @@ const asciiLinks = {
         { x: 45, y: 27, width: 10, height: 10, url: "mailto:erickrodriguez.work@gmail.com" }
     ],
     'projects.txt': [
-    { x: 25, y: 26, width: 15, height: 10, url: "https://www.linkedin.com/in/erick-rodriguez-se/" },
+    { x: 25, y: 26, width: 15, height: 10, url: "https://erickrdrgz.github.io/portfolio/" },
     ],
 };
 
