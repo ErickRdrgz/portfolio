@@ -1,0 +1,93 @@
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/InterVariable.woff2') format('woff2-variations');
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'CourierPrime';
+    src: url('fonts/CourierPrime.woff2') format('woff2-variations');
+    font-style: normal;
+    font-display: swap;
+}
+
+img {
+    -webkit-user-drag: none;
+    user-select: none;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #EAE9E4;
+    margin: 0;
+    
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+#ascii-wrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.ascii-link {
+    position: absolute;
+    cursor: pointer;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding-top: 0;
+}
+
+pre {
+    font-family: 'CourierPrime', monospace;
+    font-weight: 600;
+    letter-spacing: normal;
+    color: #FF6BC4;
+    white-space: pre;
+    line-height: 12px;
+}
+
+.page {
+    display: none;
+    opacity: 0;
+    transition: opacity 1.25s ease;
+}
+
+.page.active {
+    display: block;
+    opacity: 1;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    padding: 0;
+    gap: 30px;
+}
+
+.navbar button {
+    background: none;
+    border: none;
+    cursor: pointer;
+
+    color: #FF6BC4;
+    font-family: 'Inter';
+    font-size: 18px;
+    font-weight: 700;
+}
